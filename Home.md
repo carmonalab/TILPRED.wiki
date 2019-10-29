@@ -23,7 +23,7 @@ install_github("carmonalab/TILPRED")
 
 ### Package usage
 
-Run TILPRED on a SingleCellExperiment object containing the single-cell expression matrix
+Run TILPRED on a SingleCellExperiment object containing the single-cell expression matrix of CD8 T cells (Automatic cell type detection coming soon, meanwhile make sure to remove non CD8 T cells from your matrix) 
 ```
 sce.pred <- predictTilState(sce)
 ```
